@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio – ChockChock2 Dev</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Kanit', sans-serif;
+            background: #f6f8fa;
+            color: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;       /* ครอบจอ */
+            text-align: center;
+        }
+
+        /* กล่องกลาง */
+        .container {
+            max-width: 650px;
+            background: white;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.08);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;    /* ทำให้เป็นวงกลม */
+            object-fit: cover;
+            border: 4px solid #007bff;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin: 10px 0 5px;
+        }
+
+        h1 span {
+            color: #007bff;
+        }
+
+        .subtitle {
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* ปุ่มลิงก์ */
+        .btn {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+            padding: 14px;
+            background: #007bff;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: #0064d7;
+        }
+
+        /* ทักษะ */
+        .skills {
+            margin-top: 25px;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background: #eef3ff;
+            padding: 8px 14px;
+            margin: 5px;
+            border-radius: 10px;
+            color: #2255cc;
+            font-size: .95rem;
+        }
+
+        footer {
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- รูปโปรไฟล์ -->
+        <img src="http://appdisqus.com/wp-content/uploads/2023/12/Xiaomi-Civi-3-Strawberry-Bear-Disney-100th-Anniversary-Limited-Edition-800x533.png.webp" alt="Profile" class="profile-img">
+
+        <h1> นางสาว ธัญญลักษณ์ <span>ดวงแสง</span></h1>
+        <div class="subtitle">นักศึกษา ปี 2 | Web Developer</div>
+
+        <p>
+            ผมเป็นนักศึกษาที่ชื่นชอบการพัฒนาเว็บไซต์  
+            เน้นดีไซน์มินิมอล อ่านง่าย และตอบโจทย์ผู้ใช้งาน  
+            สนใจงาน Front-End, UX/UI และการสร้างเว็บที่สวยงามใช้งานลื่นไหล
+        </p>
+
+        <!-- ปุ่มต่าง ๆ -->
+        <a href="#" class="btn">ดูผลงาน (Projects)</a>
+        <a href="#" class="btn" style="background:#222;">ดาวน์โหลดเรซูเม่ (Resume)</a>
+        <a href="#" class="btn" style="background:#28a745;">ติดต่อฉัน (Contact)</a>
+
+        <!-- ทักษะ -->
+        <div class="skills">
+            <div class="skill-tag">HTML</div>
+            <div class="skill-tag">CSS</div>
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">React.js</div>
+            <div class="skill-tag">Figma</div>
+        </div>
+
+        <footer>
+            © 2025 ChockChock Dev
+        </footer>
+    </div>
+
+</body>
+</html>
